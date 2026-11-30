@@ -7,7 +7,6 @@ body {
   display: flex;
   justify-content: center;
 }
-/* Khung bài: nền vàng nhạt, có viền, căn giữa */
 .khung-tho {
   width: 100%;
   max-width: 640px;
@@ -18,7 +17,7 @@ body {
   text-align: center;
   box-shadow: 0 6px 20px rgba(0, 0, 0, .08);
 }
-/* Tiêu đề: chữ đỏ in đậm, nền hồng, căn giữa */
+
 .khung-tho h1 {
   color: #D40000;
   background: #FFD9E6;
@@ -28,16 +27,16 @@ body {
   margin: 0 0 10px;
   border-radius: 4px;
 }
-/* Ba khổ thơ in nghiêng */
+
 .kho {
   font-style: italic;
   font-size: 1.15rem;
   line-height: 2;
   margin: 18px 0;
 }
-.kho-xanh { color: #0033CC; }   /* khổ 1 và 3 */
-.kho-do  { color: #D40000; }    /* khổ 2 */
-/* Đường ngăn giữa các khổ: màu xanh, rộng ~55%, căn giữa */
+.kho-xanh { color: #0033CC; }   
+.kho-do  { color: #D40000; }   
+
 hr.ngan {
   width: 55%;
   border: none;
