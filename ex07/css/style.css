@@ -1,0 +1,101 @@
+:root {
+  --do: #C8102E;
+  --hong-nhat: #FBE3E8;
+  --vach-mau: #E5E7EB;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+.khung-km {
+  width: 100%;
+  max-width: 860px;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .15);
+}
+
+/* Dải tiêu đề chính */
+header {
+  background: var(--do);
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 14px;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+  background: var(--hong-nhat);
+  color: var(--do);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 7px;
+}
+
+/* Thân: 2 cột + vạch phân cách dọc ở giữa */
+.than {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.vach {
+  background: var(--vach-mau);
+  width: 1px;
+}
+
+/* Cột trái (Cách thức nhận giải) đẩy xuống dưới như ảnh mẫu */
+.cot-trai {
+  align-self: end;
+}
+
+/* Ảnh sản phẩm nổi góc phải trên của cột phải */
+.cot-phai .anh-sp {
+  float: right;
+  width: 120px;
+  margin: 0 0 10px 14px;
+  border-radius: 4px;
+}
+
+.nhan-muc {
+  color: var(--do);
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.than ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.than li {
+  margin-bottom: 6px;
+  text-align: justify;
+}
+
+/* Thu gọn còn 1 cột trên màn hình nhỏ */
+@media (max-width: 620px) {
+  .than {
+    grid-template-columns: 1fr;
+  }
+  .vach {
+    display: none;
+  }
+  .cot-trai {
+    align-self: auto;
+    order: 2;
+  }
+}
