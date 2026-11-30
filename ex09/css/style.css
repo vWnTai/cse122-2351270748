@@ -1,0 +1,128 @@
+:root {
+  --xanh: #1565C0;
+  --xanh-dam: #0d3f7a;
+  --vien-muc: #e3ebf5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+.the-cv {
+  width: 100%;
+  max-width: 860px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+  background: #FFFFFF;
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, var(--xanh), var(--xanh-dam));
+  color: #FFFFFF;
+  padding: 30px 24px;
+  text-align: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background: #FFFFFF;
+  color: var(--xanh);
+  font-size: 40px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ho-ten {
+  font-size: 20px;
+  margin: 0 0 4px;
+}
+
+.chuc-danh {
+  margin: 0 0 22px;
+  opacity: .9;
+  font-size: 14px;
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.lien-he li {
+  margin: 10px 0;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.cot-phai {
+  padding: 28px 30px;
+}
+
+.muc {
+  margin-bottom: 22px;
+}
+
+.muc:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  color: var(--xanh);
+  font-size: 17px;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--vien-muc);
+}
+
+.cot-phai p {
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ky-nang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  background: #eef3fb;
+  color: var(--xanh);
+  border: 1px solid var(--vien-muc);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.lien-ket a {
+  color: var(--xanh);
+  text-decoration: none;
+}
+
+.lien-ket a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 620px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
