@@ -1,40 +1,47 @@
+:root {
+  --xanh-nhat: #7ec8e3;
+  --xanh-dam: #0a5c8a;
+  --xanh-tieu-de: #0b3d5c;
+}
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   padding: 30px 16px;
-  /* font-family: Georgia, "Times New Roman", serif; */
+  min-height: 100vh;
   font-family: Arial, Helvetica, sans-serif;
-  background: linear-gradient(160deg, #7ec8e3, #0a5c8a);
+  background: linear-gradient(180deg, var(--xanh-nhat), var(--xanh-dam));
   display: flex;
   justify-content: center;
 }
 
-.the-noi-dung {
+.bai-viet {
   width: 100%;
-  max-width: 760px;
-  background: rgba(255, 255, 255, .92);
-  border-radius: 14px;
-  padding: 24px 30px 34px;
+  max-width: 820px;
+  background: rgba(255, 255, 255, .95);
+  border-radius: 10px;
+  padding: 28px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
 }
 
-h1 {
-  color: #0b3d5c;
+.bai-viet h1 {
+  color: var(--xanh-tieu-de);
   text-align: center;
   margin-top: 6px;
 }
 
-.mo-dau {
-  background: #0b3d5c;
+.sapo {
+  background: var(--xanh-tieu-de);
   color: #FFFFFF;
   font-style: italic;
-  padding: 16px 20px;
-  border-radius: 10px;
+  padding: 14px 18px;
+  border-radius: 6px;
   line-height: 1.7;
   margin-bottom: 20px;
 }
 
-.anh-halong {
+.anh-noi {
   float: right;
   width: 280px;
   max-width: 45%;
@@ -43,18 +50,18 @@ h1 {
   box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
 }
 
-.than {
+.than-bai {
   text-align: justify;
   line-height: 1.8;
   color: #1f2d36;
   margin-bottom: 16px;
 }
 
-.than::first-letter {
+.than-bai::first-letter {
+  float: left;
   font-size: 3rem;
   font-weight: bold;
-  color: #0b3d5c;
-  float: left;
-  line-height: 1;
-  padding: 4px 10px 0 0;
+  color: var(--xanh-tieu-de);
+  line-height: 0.85;
+  padding: 0.1rem 0.4rem 0 0;
 }
