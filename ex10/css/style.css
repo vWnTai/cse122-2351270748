@@ -1,0 +1,134 @@
+:root {
+  --xanh: #0f766e;
+  --xanh-dam: #0b5a53;
+  --xam-nhat: #e2e8f0;
+  --vien: #cbd5e1;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f4f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+.the-form {
+  width: 100%;
+  max-width: 660px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+}
+
+header {
+  background: var(--xanh);
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: .9;
+}
+
+.noi-dung {
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.truong label {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  padding: 10px 12px;
+  border: 1px solid var(--vien);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+  outline: none;
+  border-color: var(--xanh);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, .15);
+}
+
+.truong textarea {
+  resize: vertical;
+}
+
+.truong-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 20px;
+  font-size: 14px;
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+.nhom-nut button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: var(--xanh);
+  color: #FFFFFF;
+}
+
+.nut-gui:hover {
+  background: var(--xanh-dam);
+}
+
+.nut-reset {
+  background: var(--xam-nhat);
+  color: #334155;
+}
+
+.nut-reset:hover {
+  background: #cfd8e3;
+}
+
+@media (max-width: 540px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
