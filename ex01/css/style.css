@@ -1,45 +1,53 @@
+:root {
+  --nen-trang: #f3f4f6;
+  --nen-khung: #FFFDE7;
+  --vien-khung: #9E9E9E;
+  --nen-tieu-de: #FFD9E6;
+  --mau-do: #D40000;
+  --mau-xanh: #0033CC;
+}
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
   padding: 30px 16px;
   font-family: "Times New Roman", Georgia, serif;
-  background: #f3f4f6;
+  background: var(--nen-trang);
   display: flex;
   justify-content: center;
 }
+
 .khung-tho {
   width: 100%;
   max-width: 640px;
-  background: #FFFDE7;
-  border: 2px solid #9E9E9E;
-  border-radius: 8px;
-  padding: 10px 24px 40px;
+  background: var(--nen-khung);
+  border: 1px solid var(--vien-khung);
+  padding: 24px;
   text-align: center;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, .08);
 }
 
 .khung-tho h1 {
-  color: #D40000;
-  background: #FFD9E6;
+  color: var(--mau-do);
+  background: var(--nen-tieu-de);
+  font-size: 26px;
   font-weight: bold;
-  letter-spacing: 2px;
-  padding: 16px;
-  margin: 0 0 10px;
-  border-radius: 4px;
+  padding: 6px 0;
+  margin: 0 0 20px;
 }
 
 .kho {
   font-style: italic;
-  font-size: 1.15rem;
-  line-height: 2;
+  line-height: 1.7;
   margin: 18px 0;
 }
-.kho-xanh { color: #0033CC; }   
-.kho-do  { color: #D40000; }   
+
+.xanh { color: var(--mau-xanh); }
+.do   { color: var(--mau-do); }
 
 hr.ngan {
   width: 55%;
   border: none;
-  border-top: 1px solid #0033CC;
+  border-top: 1px solid var(--mau-xanh);
   margin: 24px auto;
 }
