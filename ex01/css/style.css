@@ -1,0 +1,46 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: "Times New Roman", Georgia, serif;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+}
+/* Khung bài: nền vàng nhạt, có viền, căn giữa */
+.khung-tho {
+  width: 100%;
+  max-width: 640px;
+  background: #FFFDE7;
+  border: 2px solid #9E9E9E;
+  border-radius: 8px;
+  padding: 10px 24px 40px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .08);
+}
+/* Tiêu đề: chữ đỏ in đậm, nền hồng, căn giữa */
+.khung-tho h1 {
+  color: #D40000;
+  background: #FFD9E6;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding: 16px;
+  margin: 0 0 10px;
+  border-radius: 4px;
+}
+/* Ba khổ thơ in nghiêng */
+.kho {
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 2;
+  margin: 18px 0;
+}
+.kho-xanh { color: #0033CC; }   /* khổ 1 và 3 */
+.kho-do  { color: #D40000; }    /* khổ 2 */
+/* Đường ngăn giữa các khổ: màu xanh, rộng ~55%, căn giữa */
+hr.ngan {
+  width: 55%;
+  border: none;
+  border-top: 1px solid #0033CC;
+  margin: 24px auto;
+}
