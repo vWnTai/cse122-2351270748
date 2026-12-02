@@ -77,7 +77,7 @@
         }
 
         .container {
-            max-width: 850px;
+            max-width: 920px;
             width: 100%;
             z-index: 1;
         }
@@ -212,9 +212,21 @@
             font-weight: 700;
             display: flex;
             align-items: center;
+            justify-content: space-between;
             gap: 10px;
             color: var(--text-main);
             animation: fadeUp 1s ease-out forwards;
+        }
+
+        .lab-count {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-cyan);
+            background: rgba(0, 242, 254, 0.1);
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            padding: 4px 12px;
+            border-radius: 999px;
         }
 
         .labs-grid {
@@ -324,20 +336,113 @@
             </div>
         </section>
 
-        <h2 class="section-title">📂 Danh sách bài thực hành</h2>
+        <h2 class="section-title">
+            <span>📂 Danh sách bài thực hành</span>
+            <span class="lab-count">11 bài</span>
+        </h2>
         <div class="labs-grid">
             <a href="ex01/" class="lab-card">
                 <div>
                     <div class="lab-tag">LAB 01 • HTML & CSS</div>
                     <div class="lab-name">Bài 1 – Trang thơ "Bốn mùa"</div>
-                    <div class="lab-desc">Thực hành cấu trúc HTML cơ bản, phân chia khổ thơ và định dạng CSS.</div>
+                    <div class="lab-desc">Thực hành cấu trúc HTML cơ bản, phân chia khổ thơ, đường kẻ ngang và định dạng màu sắc CSS.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex02/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 02 • FLOAT & IMAGE</div>
+                    <div class="lab-name">Bài 2 – Tour "Hành trình Trung Hoa"</div>
+                    <div class="lab-desc">Thiết kế banner quảng cáo tour du lịch kết hợp hình ảnh nổi (float) và bố cục văn bản.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex03/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 03 • ARTICLE LAYOUT</div>
+                    <div class="lab-name">Bài 3 – Di sản Vịnh Hạ Long</div>
+                    <div class="lab-desc">Trình bày bài viết giới thiệu di sản thiên nhiên với đoạn sapo, hình ảnh minh họa và thân bài.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex04/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 04 • BANNER & STYLE</div>
+                    <div class="lab-name">Bài 4 – Thành phố Đà Nẵng</div>
+                    <div class="lab-desc">Trang giới thiệu thành phố đáng sống với tiêu đề nổi bật, ảnh banner, thanh phụ và văn bản nhấn mạnh.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex05/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 05 • 2-COLUMN & LIST</div>
+                    <div class="lab-name">Bài 5 – Công ty Hoa tươi Nhân Ái</div>
+                    <div class="lab-desc">Bố cục 2 cột kết hợp hình ảnh minh họa và danh sách tùy biến kiểu đánh dấu đầu dòng.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex06/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 06 • HTML TABLE</div>
+                    <div class="lab-name">Bài 6 – Các món ngon Hà Nội</div>
+                    <div class="lab-desc">Kết hợp hình ảnh và bảng dữ liệu HTML trình bày danh sách các món ăn đặc trưng Hà Nội.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex07/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 07 • PROMO LAYOUT</div>
+                    <div class="lab-name">Bài 7 – Khuyến mãi Double Rich</div>
+                    <div class="lab-desc">Thiết kế trang thông tin khuyến mãi nhiều khu vực với 2 cột nội dung, vạch phân cách và ảnh sản phẩm.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex08/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 08 • ANCHOR & SIDEBAR</div>
+                    <div class="lab-name">Bài 8 – Ai? Cái gì? Ở đâu?</div>
+                    <div class="lab-desc">Trang tổng hợp chuyên mục với menu điều hướng bên trái, liên kết neo (anchor) và nút về đầu trang.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex09/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 09 • CV ONLINE</div>
+                    <div class="lab-name">Bài 9 – Hồ sơ cá nhân (CV)</div>
+                    <div class="lab-desc">Thiết kế giao diện CV trực tuyến 2 cột gồm avatar, thông tin liên hệ, thẻ kỹ năng và học vấn.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex10/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 10 • HTML FORM</div>
+                    <div class="lab-name">Bài 10 – Liên hệ với chúng tôi</div>
+                    <div class="lab-desc">Xây dựng biểu mẫu liên hệ gồm các trường input, select, textarea, checkbox và nút gửi/nhập lại.</div>
+                </div>
+                <div class="lab-link">Xem bài làm <span>→</span></div>
+            </a>
+
+            <a href="ex11/" class="lab-card">
+                <div>
+                    <div class="lab-tag">LAB 11 • IMAGE GALLERY</div>
+                    <div class="lab-name">Bài 11 – Danh thắng Việt Nam</div>
+                    <div class="lab-desc">Trình bày lưới thư viện ảnh danh thắng Việt Nam sử dụng thẻ figure và figcaption.</div>
                 </div>
                 <div class="lab-link">Xem bài làm <span>→</span></div>
             </a>
 
             <div class="lab-card coming-soon">
                 <div>
-                    <div class="lab-tag">LAB 02 • SẮP CẬP NHẬT</div>
+                    <div class="lab-tag">LAB 12 • SẮP CẬP NHẬT</div>
                     <div class="lab-name">Bài thực hành tiếp theo</div>
                     <div class="lab-desc">Đang trong quá trình hoàn thiện và sẽ sớm được cập nhật tại đây.</div>
                 </div>
