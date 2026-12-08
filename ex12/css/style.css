@@ -1,0 +1,103 @@
+*{
+    box-sizing: border-box; 
+    /* box-sizing: content-box; */
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url('../images/Nen.gif');
+    background-repeat: repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.khung-bai{
+    width: 420px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    padding: 24px;
+    text-align: center;
+}
+.tolich{
+    width: 220px;
+    margin: 0 auto;
+    border: 1 px solid #ccc;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+.tolich .nam{
+    color: #C62828;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+.tolich .thang{
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.tolich .ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.tolich .thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.chao{
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    margin: 16px 0;
+}
+
+#formlich{
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+#formlich input{
+    width: 68px;
+    padding: 6px;
+    border: 1px solid #90CAF9;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+    outline: none
+}
+
+#formlich input:focus{
+    border-color: #1565C0;
+}
+
+#formlich button{
+    padding: 7px 14px;
+    background-color: #1565C0;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2;
+}
+#formlich button:hover{
+    background-color: #0D47A1;
+}
