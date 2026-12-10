@@ -1,7 +1,7 @@
 :root {
-  --xanh: #1668C1;
-  --xanh-nhat: #E8F0FB;
-  --vien: #dfe3e8;
+  --primary-blue: #1668C1;
+  --blue-light: #E8F0FB;
+  --border-color: #dfe3e8;
 }
 
 * { box-sizing: border-box; }
@@ -20,18 +20,18 @@ body {
   justify-content: center;
 }
 
-.trang {
+.page {
   width: 100%;
   max-width: 960px;
 }
 
-.tieu-de-trang {
-  color: var(--xanh);
+.page-title {
+  color: var(--primary-blue);
   text-align: center;
   margin: 0 0 20px;
 }
 
-.bo-cuc {
+.layout {
   display: grid;
   grid-template-columns: 210px 1fr;
   gap: 24px;
@@ -40,7 +40,7 @@ body {
 
 .menu {
   background: #FFFFFF;
-  border: 1px solid var(--vien);
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   padding: 14px 16px;
   position: sticky;
@@ -48,7 +48,7 @@ body {
 }
 
 .menu h2 {
-  color: var(--xanh);
+  color: var(--primary-blue);
   font-size: 18px;
   margin: 0 0 10px;
 }
@@ -72,86 +72,86 @@ body {
 }
 
 .menu a:hover {
-  background: var(--xanh-nhat);
-  color: var(--xanh);
+  background: var(--blue-light);
+  color: var(--primary-blue);
 }
 
-.chuyen-muc {
+.category {
   background: #FFFFFF;
-  border: 1px solid var(--vien);
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   margin-bottom: 22px;
   overflow: hidden;
 }
 
-.thanh-tieu-de {
-  background: var(--xanh);
+.category-title {
+  background: var(--primary-blue);
   color: #FFFFFF;
   font-size: 18px;
   margin: 0;
   padding: 10px 16px;
 }
 
-.bai-viet {
+.article {
   display: flex;
   gap: 16px;
   align-items: flex-start;
   padding: 16px;
-  border-bottom: 1px solid var(--vien);
+  border-bottom: 1px solid var(--border-color);
 }
 
-.noi-dung-bai {
+.article-content {
   flex: 1;
 }
 
-.noi-dung-bai h3 {
-  color: var(--xanh);
+.article-content h3 {
+  color: var(--primary-blue);
   margin: 0 0 8px;
   font-size: 16px;
 }
 
-.noi-dung-bai p {
+.article-content p {
   text-align: justify;
   line-height: 1.7;
   margin: 0;
 }
 
-.anh-bai {
+.article-image {
   width: 140px;
   border-radius: 4px;
   flex-shrink: 0;
 }
 
-.dang-cap-nhat {
+.coming-soon {
   padding: 16px;
   font-style: italic;
   color: #777;
   margin: 0;
 }
 
-.ve-dau-trang {
+.back-to-top {
   display: inline-block;
-  color: var(--xanh);
+  color: var(--primary-blue);
   text-decoration: none;
   padding: 10px 16px;
   font-size: 14px;
 }
 
-.ve-dau-trang:hover {
+.back-to-top:hover {
   text-decoration: underline;
 }
 
 @media (max-width: 680px) {
-  .bo-cuc {
+  .layout {
     grid-template-columns: 1fr;
   }
   .menu {
     position: static;
   }
-  .bai-viet {
+  .article {
     flex-direction: column;
   }
-  .anh-bai {
+  .article-image {
     width: 100%;
   }
 }
