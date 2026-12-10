@@ -1,7 +1,7 @@
 :root {
-  --hong-dam: #C2185B;
-  --hong-nhat: #FFC0CB;
-  --xanh-link: #0000EE;
+  --pink-dark: #C2185B;
+  --pink-light: #FFC0CB;
+  --link-blue: #0000EE;
 }
 
 * { box-sizing: border-box; }
@@ -22,27 +22,27 @@ main {
 }
 
 h1 {
-  color: var(--hong-dam);
+  color: var(--pink-dark);
   font-size: 26px;
   text-align: center;
   margin: 0 0 22px;
 }
 
-.bo-cuc-2-cot {
+.two-col-layout {
   display: grid;
   grid-template-columns: 220px 1fr;
   gap: 24px;
   align-items: start;
 }
 
-.cot-anh img {
+.image-col img {
   width: 100%;
   border-radius: 8px;
 }
 
-.nhan-muc {
+.section-label {
   display: inline-block;
-  background: var(--hong-nhat);
+  background: var(--pink-light);
   color: #000;
   font-weight: bold;
   font-size: 16px;
@@ -57,19 +57,19 @@ ul {
   padding-left: 26px;
 }
 
-ul.ds-vuong { list-style-type: square; }
-ul.ds-tron  { list-style-type: circle; }
+ul.list-square { list-style-type: square; }
+ul.list-circle { list-style-type: circle; }
 
-.ban-quyen {
+.copyright {
   text-align: center;
-  color: var(--xanh-link);
+  color: var(--link-blue);
   text-decoration: underline;
   margin-top: 10px;
 }
 
 /* Thu gọn còn 1 cột trên màn hình nhỏ */
 @media (max-width: 560px) {
-  .bo-cuc-2-cot {
+  .two-col-layout {
     grid-template-columns: 1fr;
   }
 }
