@@ -1,8 +1,8 @@
 :root {
-  --xanh: #0f766e;
-  --xanh-dam: #0b5a53;
-  --xam-nhat: #e2e8f0;
-  --vien: #cbd5e1;
+  --primary-teal: #0f766e;
+  --teal-dark: #0b5a53;
+  --gray-light: #e2e8f0;
+  --border-color: #cbd5e1;
 }
 
 * { box-sizing: border-box; }
@@ -17,7 +17,7 @@ body {
   justify-content: center;
 }
 
-.the-form {
+.form-card {
   width: 100%;
   max-width: 660px;
   background: #FFFFFF;
@@ -27,7 +27,7 @@ body {
 }
 
 header {
-  background: var(--xanh);
+  background: var(--primary-teal);
   color: #FFFFFF;
   padding: 20px 26px;
 }
@@ -43,51 +43,51 @@ header p {
   opacity: .9;
 }
 
-.noi-dung {
+.form-body {
   padding: 24px 26px;
 }
 
-.dong-2-cot {
+.two-col-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
 
-.truong {
+.field {
   margin-bottom: 16px;
   display: flex;
   flex-direction: column;
 }
 
-.truong label {
+.field label {
   font-weight: bold;
   font-size: 14px;
   margin-bottom: 6px;
 }
 
-.truong input,
-.truong select,
-.truong textarea {
+.field input,
+.field select,
+.field textarea {
   padding: 10px 12px;
-  border: 1px solid var(--vien);
+  border: 1px solid var(--border-color);
   border-radius: 6px;
   font-family: inherit;
   font-size: 14px;
 }
 
-.truong input:focus,
-.truong select:focus,
-.truong textarea:focus {
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
   outline: none;
-  border-color: var(--xanh);
+  border-color: var(--primary-teal);
   box-shadow: 0 0 0 3px rgba(15, 118, 110, .15);
 }
 
-.truong textarea {
+.field textarea {
   resize: vertical;
 }
 
-.truong-check {
+.checkbox-field {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -95,12 +95,12 @@ header p {
   font-size: 14px;
 }
 
-.nhom-nut {
+.button-group {
   display: flex;
   gap: 12px;
 }
 
-.nhom-nut button {
+.button-group button {
   padding: 11px 22px;
   border: none;
   border-radius: 6px;
@@ -109,26 +109,26 @@ header p {
   cursor: pointer;
 }
 
-.nut-gui {
-  background: var(--xanh);
+.btn-submit {
+  background: var(--primary-teal);
   color: #FFFFFF;
 }
 
-.nut-gui:hover {
-  background: var(--xanh-dam);
+.btn-submit:hover {
+  background: var(--teal-dark);
 }
 
-.nut-reset {
-  background: var(--xam-nhat);
+.btn-reset {
+  background: var(--gray-light);
   color: #334155;
 }
 
-.nut-reset:hover {
+.btn-reset:hover {
   background: #cfd8e3;
 }
 
 @media (max-width: 540px) {
-  .dong-2-cot {
+  .two-col-row {
     grid-template-columns: 1fr;
   }
 }
