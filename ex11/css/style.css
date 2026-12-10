@@ -1,8 +1,8 @@
 :root {
-  --nen-trang: #0f172a;
-  --nen-figure: #1e293b;
-  --chu-sang: #e2e8f0;
-  --chu-phu: #94a3b8;
+  --page-bg: #0f172a;
+  --card-bg: #1e293b;
+  --text-light: #e2e8f0;
+  --text-muted: #94a3b8;
 }
 
 * { box-sizing: border-box; }
@@ -11,21 +11,21 @@ body {
   margin: 0;
   padding: 30px 16px;
   font-family: Arial, Helvetica, sans-serif;
-  background: var(--nen-trang);
-  color: var(--chu-sang);
+  background: var(--page-bg);
+  color: var(--text-light);
 }
 
-.thu-vien {
+.gallery {
   max-width: 1000px;
   margin: 0 auto;
 }
 
-.thu-vien h1 {
+.gallery h1 {
   text-align: center;
   margin: 0 0 24px;
 }
 
-.luoi-anh {
+.image-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
@@ -33,7 +33,7 @@ body {
 
 figure {
   margin: 0;
-  background: var(--nen-figure);
+  background: var(--card-bg);
   border-radius: 10px;
   overflow: hidden;
   transition: transform .3s ease, box-shadow .3s ease;
@@ -57,7 +57,7 @@ figure:hover img {
 }
 
 figcaption {
-  color: var(--chu-phu);
+  color: var(--text-muted);
   text-align: center;
   padding: 12px 10px;
   font-size: 14px;
@@ -65,17 +65,17 @@ figcaption {
 }
 
 figure:hover figcaption {
-  color: var(--chu-sang);
+  color: var(--text-light);
 }
 
 @media (max-width: 760px) {
-  .luoi-anh {
+  .image-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 460px) {
-  .luoi-anh {
+  .image-grid {
     grid-template-columns: 1fr;
   }
 }
