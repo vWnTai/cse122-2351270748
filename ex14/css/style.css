@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7f4;
+    color: #333333;
+    padding: 20px;
+}
+
+.page-container {
+    max-width: 1024px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    background-color: #2E7D32;
+    color: #FFEB3B;
+    text-align: center;
+    padding: 18px;
+}
+
+header h1 {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.intro {
+    color: #1b5e20;
+    font-style: italic;
+    padding: 14px 24px;
+    border-bottom: 1px solid #e0e6df;
+    line-height: 1.5;
+    background-color: #fafcfa;
+}
+
+.wonders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
+
+
+.wonder-card {
+    border: 1px solid #e0e6df;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.wonder-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(46, 125, 50, 0.12);
+}
+
+.wonder-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid #2E7D32;
+}
+
+.wonder-card .card-body {
+    padding: 12px 14px;
+}
+
+.wonder-card h2 {
+    font-size: 16px;
+    color: #1b5e20;
+    margin-bottom: 6px;
+}
+
+.wonder-card p {
+    font-size: 14px;
+    color: #444444;
+    line-height: 1.45;
+}
+
+
+@media (max-width: 768px) {
+    .wonders-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .wonders-grid {
+        grid-template-columns: 1fr;
+    }
+}
