@@ -16,22 +16,24 @@
     <form class="form-body" action="#" method="post">
       <div class="two-col-row">
         <div class="field">
-          <label for="full-name">Họ và tên</label>
+          <label for="full-name">Họ và tên <span class="required-mark">*</span></label>
           <input type="text" id="full-name" name="full-name"
-                 placeholder="Nguyễn Văn A">
+                 placeholder="Nguyễn Văn A" required minlength="2">
         </div>
         <div class="field">
-          <label for="email">Email</label>
+          <label for="email">Email <span class="required-mark">*</span></label>
           <input type="email" id="email" name="email"
-                 placeholder="ban@email.com">
+                 placeholder="ban@email.com" required>
         </div>
       </div>
 
       <div class="two-col-row">
         <div class="field">
-          <label for="phone">Số điện thoại</label>
+          <label for="phone">Số điện thoại <span class="required-mark">*</span></label>
           <input type="tel" id="phone" name="phone"
-                 placeholder="0987 654 321">
+                 placeholder="0987 654 321" required
+                 pattern="[0-9\s]{9,12}"
+                 title="Số điện thoại gồm 9–12 chữ số">
         </div>
         <div class="field">
           <label for="subject">Chủ đề</label>
@@ -44,13 +46,13 @@
       </div>
 
       <div class="field">
-        <label for="message">Nội dung</label>
+        <label for="message">Nội dung <span class="required-mark">*</span></label>
         <textarea id="message" name="message" rows="4"
-                  placeholder="Nhập nội dung cần liên hệ…"></textarea>
+                  placeholder="Nhập nội dung cần liên hệ…" required></textarea>
       </div>
 
       <div class="checkbox-field">
-        <input type="checkbox" id="agree" name="agree">
+        <input type="checkbox" id="agree" name="agree" required>
         <label for="agree">Tôi đồng ý nhận email phản hồi.</label>
       </div>
 

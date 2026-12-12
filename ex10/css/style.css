@@ -65,6 +65,10 @@ header p {
   margin-bottom: 6px;
 }
 
+.required-mark {
+  color: #dc2626;
+}
+
 .field input,
 .field select,
 .field textarea {
@@ -81,6 +85,12 @@ header p {
   outline: none;
   border-color: var(--primary-teal);
   box-shadow: 0 0 0 3px rgba(15, 118, 110, .15);
+}
+
+/* Hiển thị viền đỏ khi trường bắt buộc nhập sai sau khi bấm Gửi */
+.field input:user-invalid,
+.field textarea:user-invalid {
+  border-color: #dc2626;
 }
 
 .field textarea {
