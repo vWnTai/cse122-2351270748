@@ -1,56 +1,56 @@
-function capNhatLoiChao() {
-    const gioHienTai = new Date().getHours();
-    const theLoiChao = document.getElementById('loi-chao');
+function updateGreeting() {
+    const currentHour = new Date().getHours();
+    const greetingEl = document.getElementById('greeting');
 
-    if (gioHienTai < 12) {
-        theLoiChao.textContent = 'Chào buổi sáng!';
-    } else if (gioHienTai < 18) {
-        theLoiChao.textContent = 'Chào buổi chiều!';
+    if (currentHour < 12) {
+        greetingEl.textContent = 'Chào buổi sáng!';
+    } else if (currentHour < 18) {
+        greetingEl.textContent = 'Chào buổi chiều!';
     } else {
-        theLoiChao.textContent = 'Chào buổi tối!';
+        greetingEl.textContent = 'Chào buổi tối!';
     }
 }
 
-function inToLich(ngay, thang, nam) {
-    const doiTuongNgay = new Date(nam, thang - 1, ngay);
+function renderCalendar(day, month, year) {
+    const dateObj = new Date(year, month - 1, day);
     if (
-        doiTuongNgay.getFullYear() !== nam ||
-        doiTuongNgay.getMonth() !== thang - 1 ||
-        doiTuongNgay.getDate() !== ngay
+        dateObj.getFullYear() !== year ||
+        dateObj.getMonth() !== month - 1 ||
+        dateObj.getDate() !== day
     ) {
         alert('Ngày tháng năm không hợp lệ! Vui lòng kiểm tra lại.');
         return;
     }
 
-    const dinhDangThu = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' }).format(doiTuongNgay);
-    const thuChuanHoa = dinhDangThu.charAt(0).toUpperCase() + dinhDangThu.slice(1);
+    const formattedWeekday = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' }).format(dateObj);
+    const weekdayText = formattedWeekday.charAt(0).toUpperCase() + formattedWeekday.slice(1);
 
-    document.getElementById('hien-thi-nam').textContent = nam;
-    document.getElementById('hien-thi-thang').textContent = 'Tháng ' + thang;
-    document.getElementById('hien-thi-ngay').textContent = ngay;
-    document.getElementById('hien-thi-thu').textContent = thuChuanHoa;
+    document.getElementById('display-year').textContent = year;
+    document.getElementById('display-month').textContent = 'Tháng ' + month;
+    document.getElementById('display-day').textContent = day;
+    document.getElementById('display-weekday').textContent = weekdayText;
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-    capNhatLoiChao();
+    updateGreeting();
 
-    const homNay = new Date();
-    const ngayMacDinh = homNay.getDate();
-    const thangMacDinh = homNay.getMonth() + 1;
-    const namMacDinh = homNay.getFullYear();
+    const today = new Date();
+    const defaultDay = today.getDate();
+    const defaultMonth = today.getMonth() + 1;
+    const defaultYear = today.getFullYear();
 
-    document.getElementById('input-ngay').value = ngayMacDinh;
-    document.getElementById('input-thang').value = thangMacDinh;
-    document.getElementById('input-nam').value = namMacDinh;
-    inToLich(ngayMacDinh, thangMacDinh, namMacDinh);
+    document.getElementById('input-day').value = defaultDay;
+    document.getElementById('input-month').value = defaultMonth;
+    document.getElementById('input-year').value = defaultYear;
+    renderCalendar(defaultDay, defaultMonth, defaultYear);
 
-    const formLich = document.getElementById('formlich');
-    formLich.addEventListener('submit', function (event) {
+    const calendarForm = document.getElementById('calendar-form');
+    calendarForm.addEventListener('submit', function (event) {
         event.preventDefault();
-        const ngay = parseInt(document.getElementById('input-ngay').value, 10);
-        const thang = parseInt(document.getElementById('input-thang').value, 10);
-        const nam = parseInt(document.getElementById('input-nam').value, 10);
+        const day = parseInt(document.getElementById('input-day').value, 10);
+        const month = parseInt(document.getElementById('input-month').value, 10);
+        const year = parseInt(document.getElementById('input-year').value, 10);
 
-        inToLich(ngay, thang, nam);
+        renderCalendar(day, month, year);
     });
 });

@@ -7,19 +7,19 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="khung-bai">
+    <div class="card">
 
-        <div class="tolich" id="ketqua">
-            <div class="nam" id="hien-thi-nam">2026</div>
-            <div class="thang" id="hien-thi-thang">Tháng 12</div>
-            <div class="ngay" id="hien-thi-ngay">24</div>
-            <div class="thu" id="hien-thi-thu">Thứ Năm</div>
+        <div class="calendar" id="calendar-result">
+            <div class="year" id="display-year">2026</div>
+            <div class="month" id="display-month">Tháng 12</div>
+            <div class="day" id="display-day">24</div>
+            <div class="weekday" id="display-weekday">Thứ Năm</div>
         </div>
-        <p class="chao" id="loi-chao"></p>
-        <form id="formlich">
-            <input type="number" id="input-ngay" min="1" max="31" placeholder="Ngày" required>
-            <input type="number" id="input-thang" min="1" max="12" placeholder="Tháng" required>
-            <input type="number" id="input-nam" min="1900" max="2100" placeholder="Năm" required>
+        <p class="greeting" id="greeting"></p>
+        <form id="calendar-form">
+            <input type="number" id="input-day" min="1" max="31" placeholder="Ngày" required>
+            <input type="number" id="input-month" min="1" max="12" placeholder="Tháng" required>
+            <input type="number" id="input-year" min="1900" max="2100" placeholder="Năm" required>
             <button type="submit">In lịch</button>
         </form>
     </div>
