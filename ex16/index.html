@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 16 - Ứng dụng Quản lý danh sách việc cần làm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <article class="todo-app">
+        <header class="app-header">
+            <h1>Danh sách việc cần làm</h1>
+            <p>Quản lý công việc hằng ngày và theo dõi tiến độ hoàn thành</p>
+        </header>
+
+        <form class="input-bar" id="todo-form">
+            <input
+                type="text"
+                id="todo-input"
+                placeholder="Nhập công việc cần làm..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" class="btn-add">Thêm</button>
+        </form>
+
+        <ul class="todo-list" id="todo-list"></ul>
+
+        <footer class="todo-footer">
+            <span id="remaining-count">Còn 0 việc chưa hoàn thành</span>
+        </footer>
+    </article>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
