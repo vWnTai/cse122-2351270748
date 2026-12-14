@@ -3,7 +3,6 @@
     --calc-bg: #111827;
     --display-bg: #022c22;
     --display-text: #4ade80;
-    --display-subtext: #86efac;
     --btn-number-bg: #25313f;
     --btn-operator-bg: #0d6efd;
     --btn-clear-bg: #dc2626;
@@ -20,7 +19,7 @@
 body {
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
-    background: radial-gradient(circle at top, #1e293b, var(--page-bg));
+    background-color: var(--page-bg);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -34,7 +33,6 @@ body {
     border-radius: 16px;
     padding: 18px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .display {
@@ -45,16 +43,12 @@ body {
     padding: 16px 14px;
     border-radius: 10px;
     margin-bottom: 16px;
-    border: 1px solid rgba(74, 222, 128, 0.2);
-    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.45);
     overflow: hidden;
 }
 
 .expression {
     min-height: 22px;
     font-size: 15px;
-    color: var(--display-subtext);
-    opacity: 0.85;
     margin-bottom: 6px;
     white-space: nowrap;
     overflow-x: auto;
@@ -93,17 +87,6 @@ body {
     font-weight: bold;
     cursor: pointer;
     user-select: none;
-    transition: transform 0.1s ease, filter 0.15s ease, box-shadow 0.15s ease;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-}
-
-.btn:hover {
-    filter: brightness(1.12);
-}
-
-.btn:active {
-    transform: scale(0.96);
-    filter: brightness(0.95);
 }
 
 .btn-number {
