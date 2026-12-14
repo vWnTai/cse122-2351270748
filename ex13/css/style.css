@@ -37,6 +37,15 @@ body{
     height: 48px;
     width: auto;
 }
+.clock .colon {
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
 .greeting {
     margin-top: 18px;
     font-size: 18px;
