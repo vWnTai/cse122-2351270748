@@ -2,14 +2,12 @@
     --page-bg: #f5f3ff;
     --card-bg: #ffffff;
     --primary-purple: #6d28d9;
-    --primary-purple-hover: #5b21b6;
     --border-dashed: #ede9fe;
     --border-input: #d8b4fe;
     --text-main: #1f2937;
     --text-done: #9ca3af;
     --text-muted: #6b7280;
     --delete-bg: #fde2e2;
-    --delete-bg-hover: #fecaca;
     --delete-text: #b91c1c;
 }
 
@@ -60,7 +58,6 @@ body {
     gap: 10px;
     padding: 18px 24px;
     border-bottom: 1px solid var(--border-dashed);
-    background-color: #faf9ff;
 }
 
 .input-bar input {
@@ -71,12 +68,10 @@ body {
     font-size: 15px;
     color: var(--text-main);
     outline: none;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .input-bar input:focus {
     border-color: var(--primary-purple);
-    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.15);
 }
 
 .btn-add {
@@ -88,11 +83,6 @@ body {
     font-size: 15px;
     font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-.btn-add:hover {
-    background-color: var(--primary-purple-hover);
 }
 
 .todo-list {
@@ -107,6 +97,7 @@ body {
     gap: 12px;
     padding: 14px 0;
     border-bottom: 1px dashed var(--border-dashed);
+    cursor: pointer;
 }
 
 .todo-list li:last-child {
@@ -164,11 +155,6 @@ body {
     font-weight: bold;
     cursor: pointer;
     flex-shrink: 0;
-    transition: background-color 0.2s ease;
-}
-
-.btn-delete:hover {
-    background-color: var(--delete-bg-hover);
 }
 
 .empty-state {
@@ -181,7 +167,6 @@ body {
 
 .todo-footer {
     padding: 14px 24px;
-    background-color: #faf9ff;
     border-top: 1px solid var(--border-dashed);
     font-size: 14px;
     color: var(--text-muted);

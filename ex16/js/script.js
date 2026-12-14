@@ -35,12 +35,12 @@ function renderTodos() {
         if (todo.done) {
             li.classList.add('done');
         }
+        li.addEventListener('click', function () {
+            toggleTodo(todo.id);
+        });
 
         const taskItem = document.createElement('div');
         taskItem.className = 'task-item';
-        taskItem.addEventListener('click', function () {
-            toggleTodo(todo.id);
-        });
 
         const checkbox = document.createElement('span');
         checkbox.className = 'checkbox';
@@ -57,7 +57,8 @@ function renderTodos() {
         deleteBtn.type = 'button';
         deleteBtn.className = 'btn-delete';
         deleteBtn.textContent = 'Xoá';
-        deleteBtn.addEventListener('click', function () {
+        deleteBtn.addEventListener('click', function (event) {
+            event.stopPropagation();
             deleteTodo(todo.id);
         });
 
