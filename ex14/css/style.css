@@ -17,7 +17,6 @@ body {
     background-color: #ffffff;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
 header {
@@ -38,7 +37,6 @@ header h1 {
     padding: 14px 24px;
     border-bottom: 1px solid #e0e6df;
     line-height: 1.5;
-    background-color: #fafcfa;
 }
 
 .wonders-grid {
@@ -56,12 +54,6 @@ header h1 {
     background-color: #ffffff;
     display: flex;
     flex-direction: column;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.wonder-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgba(46, 125, 50, 0.12);
 }
 
 .wonder-card img {
