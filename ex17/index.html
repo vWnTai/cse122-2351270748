@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 17 - Kiểm tra dữ liệu biểu mẫu (Form Validation)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form class="register-form" id="register-form" novalidate>
+        <header class="form-header">
+            <h1>Đăng ký tài khoản</h1>
+            <p>Vui lòng điền đầy đủ thông tin bên dưới để tạo tài khoản mới</p>
+        </header>
+
+        <div class="field">
+            <label for="full-name">Họ và tên</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Nguyễn Văn An" autocomplete="name">
+            <div class="feedback" id="full-name-feedback"></div>
+        </div>
+
+        <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
+            <div class="feedback" id="email-feedback"></div>
+        </div>
+
+        <div class="field">
+            <label for="password">Mật khẩu</label>
+            <input type="password" id="password" name="password" placeholder="Ít nhất 6 ký tự" autocomplete="new-password">
+            <div class="feedback" id="password-feedback"></div>
+        </div>
+
+        <div class="field">
+            <label for="confirm-password">Xác nhận mật khẩu</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
+            <div class="feedback" id="confirm-password-feedback"></div>
+        </div>
+
+        <button type="submit" class="btn-submit">Đăng ký</button>
+        <div class="form-status" id="form-status" aria-live="polite"></div>
+    </form>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
