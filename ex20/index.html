@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <svg class="svg-filters" width="0" height="0" aria-hidden="true">
+        <defs>
+            <filter id="wave-filter">
+                <feTurbulence type="fractalNoise" baseFrequency="0.02 0.08" numOctaves="2" result="noise" />
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="lab-container">
+        <header class="lab-header">
+            <h1>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG</h1>
+            <p>Chọn một trong 13 hiệu ứng bên dưới để xem trực tiếp kết quả</p>
+        </header>
+
+        <section class="image-frame">
+            <div class="stage">
+                <img
+                    src="images/hoahong.gif"
+                    alt="Hoa hồng minh họa hiệu ứng CSS3"
+                    id="preview-image"
+                    class="preview-image effect-gray"
+                >
+                <p class="art-text">Special For You</p>
+            </div>
+            <div class="effect-status" id="effect-status">Hiệu ứng hiện tại: Gray — filter: grayscale(1)</div>
+        </section>
+
+        <section class="button-bar" id="button-bar" aria-label="Danh sách 13 hiệu ứng ảnh">
+            <button type="button" class="effect-btn active" data-effect="gray" data-label="Gray — filter: grayscale(1)">Gray</button>
+            <button type="button" class="effect-btn" data-effect="xray" data-label="Xray — filter: grayscale(1) invert(1) contrast(1.2)">Xray</button>
+            <button type="button" class="effect-btn" data-effect="invert" data-label="Invert — filter: invert(1)">Invert</button>
+            <button type="button" class="effect-btn" data-effect="fliph" data-label="FlipH — transform: scaleX(-1)">FlipH</button>
+            <button type="button" class="effect-btn" data-effect="flipv" data-label="FlipV — transform: scaleY(-1)">FlipV</button>
+            <button type="button" class="effect-btn" data-effect="glow" data-label="Glow — filter: drop-shadow(0 0 12px #facc15)">Glow</button>
+            <button type="button" class="effect-btn" data-effect="shadow" data-label="Shadow — filter: drop-shadow(6px 6px 8px rgba(0,0,0,0.75))">Shadow</button>
+            <button type="button" class="effect-btn" data-effect="bold-shadow" data-label="Bold Shadow — filter: drop-shadow(10px 10px 4px rgba(0,0,0,0.95))">Bold Shadow</button>
+            <button type="button" class="effect-btn" data-effect="drop-shadow" data-label="DropShadow — filter: drop-shadow(8px 10px 0 #0d6efd)">DropShadow</button>
+            <button type="button" class="effect-btn" data-effect="blur" data-label="Blur — filter: blur(4px)">Blur</button>
+            <button type="button" class="effect-btn" data-effect="wave" data-label="Wave — filter: url(#wave-filter)">Wave</button>
+            <button type="button" class="effect-btn" data-effect="mask" data-label="Mask — filter: sepia(1) hue-rotate(190deg) saturate(4)">Mask</button>
+            <button type="button" class="effect-btn" data-effect="alpha" data-label="Alpha — filter: opacity(0.45)">Alpha</button>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
