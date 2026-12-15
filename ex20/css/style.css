@@ -1,0 +1,185 @@
+:root {
+    --page-bg: #0f1419;
+    --frame-bg: #1c2226;
+    --btn-bg: #2b343b;
+    --btn-hover: #3a4650;
+    --accent-blue: #0d6efd;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.svg-filters {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--page-bg);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+.lab-container {
+    width: 100%;
+    max-width: 780px;
+    text-align: center;
+}
+
+.lab-header {
+    margin-bottom: 20px;
+}
+
+.lab-header h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.lab-header p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.image-frame {
+    background-color: var(--frame-bg);
+    border-radius: 12px;
+    padding: 28px 20px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stage {
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.preview-image {
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+}
+
+.art-text {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #fff3b0 0%, #facc15 35%, #d97706 65%, #fef08a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 2px 6px rgba(250, 204, 21, 0.25));
+}
+
+.effect-status {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.button-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.effect-btn {
+    background-color: var(--btn-bg);
+    color: var(--text-main);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 9px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.12s ease, box-shadow 0.2s ease;
+}
+
+.effect-btn:hover {
+    background-color: var(--btn-hover);
+    transform: translateY(-1px);
+}
+
+.effect-btn.active {
+    background-color: var(--accent-blue);
+    border-color: var(--accent-blue);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(13, 110, 253, 0.4);
+}
+
+/* 13 CSS3 & SVG Filter Effects */
+.effect-gray {
+    filter: grayscale(1);
+}
+
+.effect-xray {
+    filter: grayscale(1) invert(1) contrast(1.2);
+}
+
+.effect-invert {
+    filter: invert(1);
+}
+
+.effect-fliph {
+    transform: scaleX(-1);
+}
+
+.effect-flipv {
+    transform: scaleY(-1);
+}
+
+.effect-glow {
+    filter: drop-shadow(0 0 12px #facc15) drop-shadow(0 0 24px #f59e0b);
+}
+
+.effect-shadow {
+    filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75));
+}
+
+.effect-bold-shadow {
+    filter: drop-shadow(10px 10px 4px rgba(0, 0, 0, 0.95));
+}
+
+.effect-drop-shadow {
+    filter: drop-shadow(8px 10px 0 #0d6efd);
+}
+
+.effect-blur {
+    filter: blur(4px);
+}
+
+.effect-wave {
+    filter: url(#wave-filter);
+}
+
+.effect-mask {
+    filter: sepia(1) hue-rotate(190deg) saturate(4) brightness(0.95);
+}
+
+.effect-alpha {
+    filter: opacity(0.45);
+}
