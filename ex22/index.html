@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 22 - Chuyển đổi giao diện Sáng / Tối</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="top-bar">
+            <div class="title-group">
+                <h1>Chế độ Tối / Sáng</h1>
+                <span class="mode-badge" id="mode-label">Đang dùng: Chế độ Sáng</span>
+            </div>
+
+            <div class="toggle-wrapper">
+                <span class="toggle-icon" aria-hidden="true">☀</span>
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Chuyển đổi chế độ Sáng và Tối"
+                    aria-pressed="false"
+                >
+                    <span class="toggle-knob"></span>
+                </button>
+                <span class="toggle-icon" aria-hidden="true">☾</span>
+            </div>
+        </header>
+
+        <section class="intro-card">
+            <h2>Kỹ thuật Dark / Light Theme với CSS Variables</h2>
+            <p>
+                Toàn bộ màu nền, màu chữ, thẻ nội dung, viền và màu nhấn được khai báo tập trung
+                trong <code>:root</code> (chế độ Sáng) và ghi đè trong <code>body.dark</code> (chế độ Tối).
+                Khi bấm nút gạt, JavaScript chỉ cần bật/tắt một lớp CSS duy nhất để đổi toàn bộ giao diện mượt mà.
+            </p>
+        </section>
+
+        <section class="cards-grid">
+            <article class="info-card">
+                <div class="card-tag">01 • CSS VARIABLES</div>
+                <h3>Quản lý bảng màu tập trung</h3>
+                <p>
+                    Sử dụng các biến <code>--bg-color</code>, <code>--text-color</code>,
+                    <code>--card-bg</code>, <code>--border-color</code> và <code>--accent-color</code>
+                    giúp bảo trì giao diện nhanh chóng.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-tag">02 • TRANSITION</div>
+                <h3>Chuyển màu êm dịu</h3>
+                <p>
+                    Thuộc tính <code>transition</code> đồng bộ trên nền, chữ và viền giúp mắt
+                    người dùng thích nghi tự nhiên khi đổi chế độ hiển thị.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-tag">03 • JAVASCRIPT</div>
+                <h3>Ghi nhớ tùy chọn</h3>
+                <p>
+                    Trạng thái Sáng / Tối được lưu vào <code>localStorage</code> để giữ nguyên
+                    giao diện yêu thích mỗi khi bạn tải lại trang.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
