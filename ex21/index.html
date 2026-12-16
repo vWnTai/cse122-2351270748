@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 21 - Cổng thông tin 4 vùng với CSS Grid Areas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="portal-grid">
+        <header class="banner">
+            <img src="images/LogoTT.gif" alt="Logo Trung tâm Tin học" class="banner-logo">
+            <div class="banner-text">
+                <h1>Hệ thống bài tập Lập trình Web</h1>
+                <p>Cổng thông tin học tập HTML5, CSS3 &amp; JavaScript</p>
+            </div>
+        </header>
+
+        <nav class="sidebar-menu" aria-label="Danh mục bài học">
+            <h2>Chuyên đề</h2>
+            <ul>
+                <li><a href="#html-section">Ngôn ngữ HTML</a></li>
+                <li><a href="#js-section">Ngôn ngữ JavaScript</a></li>
+                <li><a href="#js-objects">Các đối tượng trong JavaScript</a></li>
+                <li><a href="#css-layout">CSS và bố cục hiện đại</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <section id="html-section" class="topic-card">
+                <h2>1. Ngôn ngữ HTML</h2>
+                <p>
+                    HTML5 cung cấp hệ thống thẻ ngữ nghĩa như <code>&lt;header&gt;</code>,
+                    <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;aside&gt;</code>
+                    giúp tổ chức tài liệu web rõ ràng, chuẩn SEO và hỗ trợ tốt cho khả năng truy cập.
+                </p>
+            </section>
+
+            <section id="js-section" class="topic-card">
+                <h2>2. Ngôn ngữ JavaScript</h2>
+                <p>
+                    JavaScript giúp trang web tương tác linh hoạt phía trình duyệt: xử lý sự kiện
+                    người dùng, kiểm tra dữ liệu biểu mẫu và cập nhật nội dung trực tiếp không cần tải lại trang.
+                </p>
+            </section>
+
+            <section id="js-objects" class="topic-card">
+                <h2>3. Các đối tượng trong JavaScript</h2>
+                <p>
+                    Làm việc với các đối tượng dựng sẵn như <code>Date</code>, <code>Math</code>,
+                    <code>Array</code>, <code>String</code> và cây <code>DOM</code> giúp xây dựng
+                    các ứng dụng thực tế như lịch vạn niên, đồng hồ số hay quản lý danh sách công việc.
+                </p>
+            </section>
+
+            <section id="css-layout" class="topic-card">
+                <h2>4. CSS và bố cục hiện đại</h2>
+                <p>
+                    CSS Grid Areas cho phép định nghĩa bố cục 2 chiều trực quan bằng
+                    <code>grid-template-areas</code>, thay thế hoàn toàn thẻ <code>&lt;frameset&gt;</code>
+                    cũ và dễ dàng thích ứng với màn hình di động qua <code>@media</code>.
+                </p>
+            </section>
+        </main>
+
+        <aside class="ads-sidebar" aria-label="Quảng cáo">
+            <h2>Thông tin nổi bật</h2>
+            <div class="ads-list">
+                <a href="#" class="ad-item">
+                    <img src="images/Qcao01.gif" alt="Quảng cáo 1">
+                </a>
+                <a href="#" class="ad-item">
+                    <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+                </a>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
